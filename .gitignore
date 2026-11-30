@@ -1,0 +1,65 @@
+# .NET build and publish output
+[Bb]in/
+[Oo]bj/
+[Aa]rtifacts/
+[Pp]ublish/
+[Ll]og/
+[Ll]ogs/
+*.binlog
+
+# Test, coverage, and benchmark output
+[Tt]est[Rr]esults/
+[Bb]enchmark[Dd]ot[Nn]et.[Aa]rtifacts/
+[Cc]overage/
+*.coverage
+*.coveragexml
+*.coverage.json
+*.opencover.xml
+*.cobertura.xml
+*.trx
+
+# NuGet packages and generated packages
+**/[Pp]ackages/
+*.nupkg
+*.snupkg
+*.nuget.props
+*.nuget.targets
+
+# Visual Studio and user-specific files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# VS Code, Rider, and ReSharper
+.vscode/
+.idea/
+*.sln.iml
+_ReSharper*/
+*.DotSettings.user
+
+# Build tools and analysis caches
+.sonarqube/
+.ncrunch*
+*.cache
+*.pdb
+
+# Local settings, secrets, and certificates
+appsettings.*.local.json
+secrets.json
+*.pfx
+*.p12
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
